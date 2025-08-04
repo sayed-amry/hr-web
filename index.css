@@ -1,0 +1,10 @@
+*{
+    margin: 0;
+    height: 0;
+    box-sizing: border-box;
+}
+.carcale{
+   background-color: red;
+   margin : 50%;
+
+}
